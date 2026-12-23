@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this note if you use it."
+title: "Uneven day numbers in Zapotec calendar names"
+type: dataset
+authors:
+  - family-names: Lungu
+    given-names: Gratian Silviu
+version: "1"
+date-released: 2026-12-23
