@@ -70,5 +70,5 @@ if __name__ == "__main__":
     ax.set_xticks(list(NUMS)); ax.set_xlim(.4, 15.2); ax.set_xlabel("Number in the calendar name"); ax.set_ylabel("Names (once per site)")
     ax.set_title("4, 9, 11 and 12 are rare in Zapotec calendar names, 5 is common", fontsize=11, loc="left")
     for s in ("top", "right"): ax.spines[s].set_visible(False)
-    fig.text(.01, .01, "514 names. Lines: 95% range when whole sites are resampled. Source of the names: Urcid 2001, Appendix 1.", fontsize=7)
+    fig.text(.01, .01, "%d names. Lines: 95%% range when whole sites are resampled. Source of the names: Urcid 2001, Appendix 1." % sum(ALL), fontsize=7)
     fig.tight_layout(rect=(0, .03, 1, 1)); fig.savefig("chart.png")
